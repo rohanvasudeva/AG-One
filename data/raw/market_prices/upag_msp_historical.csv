@@ -1,0 +1,1004 @@
+Country,Crop,Season,Year,Value,UOM,Metric,Crop Category
+All India,Bajra,Kharif,2013-14,1250.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2013-14,1100.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2013-14,5500.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2013-14,5250.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2013-14,3100.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2013-14,4000.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2013-14,1500.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2013-14,1520.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2013-14,2300.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2013-14,2950.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2013-14,4000.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2013-14,1310.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2013-14,3700.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2013-14,4500.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2013-14,3500.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy(F)/Grade'A',Kharif,2013-14,1345.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2013-14,1500.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2013-14,3050.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2013-14,3000.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2013-14,4500.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Black,Kharif,2013-14,2500.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2013-14,2560.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2013-14,210.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2013-14,3700.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2013-14,4300.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2013-14,4300.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2013-14,1400.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2014-15,1250.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2014-15,1150.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2014-15,5830.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2014-15,5550.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2014-15,3175.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2014-15,4000.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2014-15,1530.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2014-15,1550.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2014-15,2400.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2014-15,3075.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2014-15,4050.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2014-15,1310.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2014-15,3750.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2014-15,4600.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2014-15,3600.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2014-15,1360.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2014-15,1400.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2014-15,1550.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2014-15,3100.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2014-15,3050.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2014-15,4600.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Black,Kharif,2014-15,2500.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2014-15,2560.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2014-15,220.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2014-15,3750.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2014-15,4350.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2014-15,4350.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2014-15,1450.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2015-16,1275.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2015-16,1225.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2015-16,6240.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2015-16,5950.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2015-16,3500.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2015-16,4030.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2015-16,1570.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2015-16,1590.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2015-16,2700.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2015-16,3400.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2015-16,4100.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2015-16,1325.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2015-16,3800.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2015-16,4850.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2015-16,3650.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2015-16,1410.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2015-16,1450.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2015-16,1650.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2015-16,3350.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2015-16,3300.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2015-16,4700.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2015-16,2600.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2015-16,230.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2015-16,3800.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2015-16,4625.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2015-16,4625.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2015-16,1525.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2016-17,1330.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2016-17,1325.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2016-17,6785.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2016-17,6500.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2016-17,4000.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2016-17,4220.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2016-17,1625.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2016-17,1650.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2016-17,3200.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2016-17,3950.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2016-17,4160.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2016-17,1365.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2016-17,3860.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2016-17,5225.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2016-17,3825.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2016-17,1470.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2016-17,1510.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2016-17,1725.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2016-17,3700.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2016-17,3700.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2016-17,5000.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2016-17,2775.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2016-17,230.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2016-17,3950.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2016-17,5050.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2016-17,5000.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2016-17,1625.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2017-18,1425.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2017-18,1410.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2017-18,7750.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2017-18,7511.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2017-18,4400.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2017-18,4450.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2017-18,1700.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2017-18,1725.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2017-18,3500.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2017-18,4250.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2017-18,4320.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2017-18,1425.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2017-18,4020.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2017-18,5575.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2017-18,4050.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2017-18,1550.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2017-18,1590.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2017-18,1900.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2017-18,4000.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2017-18,4100.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2017-18,5300.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2017-18,3050.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2017-18,255.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2017-18,4100.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2017-18,5450.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2017-18,5400.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2017-18,1735.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2018-19,1950.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2018-19,1440.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2018-19,9920.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2018-19,9521.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2018-19,4620.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2018-19,4890.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2018-19,2430.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2018-19,2450.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2018-19,3700.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2018-19,4475.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2018-19,5450.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2018-19,1700.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2018-19,5150.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2018-19,6975.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2018-19,5877.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2018-19,1750.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2018-19,1770.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2018-19,2897.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2018-19,4200.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2018-19,4945.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2018-19,6249.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2018-19,3399.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2018-19,275.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2018-19,5388.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2018-19,5675.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2018-19,5600.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2018-19,1840.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2019-20,2000.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2019-20,1525.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2019-20,10300.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2019-20,9960.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2019-20,4875.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2019-20,5090.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2019-20,2550.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2019-20,2570.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2019-20,3950.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2019-20,4800.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2019-20,5550.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2019-20,1760.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2019-20,5255.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2019-20,7050.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2019-20,5940.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2019-20,1815.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2019-20,1835.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2019-20,3150.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2019-20,4425.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2019-20,5215.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2019-20,6485.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2019-20,3710.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2019-20,275.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2019-20,5650.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2019-20,5800.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2019-20,5700.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2019-20,1925.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2020-21,2150.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2020-21,1600.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2020-21,10600.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2020-21,10335.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2020-21,5100.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2020-21,5275.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2020-21,2620.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2020-21,2640.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2020-21,4225.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2020-21,5100.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2020-21,5825.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2020-21,1850.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2020-21,5515.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2020-21,7196.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2020-21,6695.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2020-21,1868.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2020-21,1888.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2020-21,3295.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2020-21,4650.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2020-21,5327.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2020-21,6855.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2020-21,3880.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2020-21,285.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2020-21,5885.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2020-21,6000.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2020-21,6000.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2020-21,1975.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2021-22,2250.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2021-22,1635.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2021-22,11000.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2021-22,10590.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2021-22,5230.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2021-22,5550.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2021-22,2738.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2021-22,2758.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2021-22,4500.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2021-22,5500.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2021-22,6025.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2021-22,1870.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2021-22,5726.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2021-22,7275.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2021-22,6930.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2021-22,1940.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2021-22,1960.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2021-22,3377.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2021-22,5050.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2021-22,5441.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2021-22,7307.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2021-22,3950.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2021-22,290.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2021-22,6015.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2021-22,6300.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2021-22,6300.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2021-22,2015.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2022-23,2350.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2022-23,1735.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2022-23,11750.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2022-23,10860.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2022-23,5335.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2022-23,5850.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2022-23,2970.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2022-23,2990.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2022-23,4750.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2022-23,6000.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2022-23,6380.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2022-23,1962.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2022-23,6080.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2022-23,7755.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2022-23,7287.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2022-23,2040.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2022-23,2060.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2022-23,3578.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2022-23,5450.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2022-23,5650.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2022-23,7830.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2022-23,4300.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2022-23,305.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2022-23,6400.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2022-23,6600.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2022-23,6600.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2022-23,2125.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2023-24,2500.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2023-24,1850.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2023-24,11750.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2023-24,10860.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2023-24,5440.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2023-24,6377.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2023-24,3180.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2023-24,3225.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2023-24,5050.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2023-24,6425.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2023-24,7020.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2023-24,2090.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2023-24,6620.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2023-24,8558.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2023-24,7734.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2023-24,2183.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2023-24,2203.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2023-24,3846.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2023-24,5650.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2023-24,5800.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2023-24,8635.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2023-24,4600.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2023-24,315.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2023-24,6760.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2023-24,7000.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2023-24,6950.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2023-24,2275.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2024-25,2625.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2024-25,1980.0,Rs/Qtl,MSP,Cereals
+All India,Gram,Rabi,2024-25,5650.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2024-25,6783.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2024-25,3371.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2024-25,3421.0,Rs/Qtl,MSP,Cereals
+All India,Lentil (Masur),Rabi,2024-25,6700.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2024-25,7521.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2024-25,2225.0,Rs/Qtl,MSP,Cereals
+All India,Moong,Kharif,2024-25,8682.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2024-25,8717.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2024-25,2300.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2024-25,2320.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2024-25,4290.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2024-25,5950.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2024-25,5940.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2024-25,9267.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2024-25,4892.0,Rs/Qtl,MSP,Oilseeds
+All India,SunflowerSeed,Kharif,2024-25,7280.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2024-25,7550.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2024-25,7400.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2024-25,2425.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2025-26,2775.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2025-26,2150.0,Rs/Qtl,MSP,Cereals
+All India,Copra (Ball),Other,2025-26,12100.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Copra (Milling),Other,2025-26,11582.0,Rs/Qtl,MSP,Commercial crops subsidiary
+All India,Gram,Rabi,2025-26,5650.0,Rs/Qtl,MSP,Pulses
+All India,Groundnut,Kharif,2025-26,7263.0,Rs/Qtl,MSP,Oilseeds
+All India,Jowar-Hybrid,Kharif,2025-26,3699.0,Rs/Qtl,MSP,Cereals
+All India,Jowar-Maldandi,Kharif,2025-26,3749.0,Rs/Qtl,MSP,Cereals
+All India,Jute,Other,2025-26,5650.0,Rs/Qtl,MSP,Commercial crops
+All India,Lentil (Masur),Rabi,2025-26,6700.0,Rs/Qtl,MSP,Pulses
+All India,Long Staple Cotton,Kharif,2025-26,8110.0,Rs/Qtl,MSP,Commercial crops
+All India,Maize,Kharif,2025-26,2400.0,Rs/Qtl,MSP,Cereals
+All India,Medium Staple Cotton,Kharif,2025-26,7710.0,Rs/Qtl,MSP,Commercial crops
+All India,Moong,Kharif,2025-26,8768.0,Rs/Qtl,MSP,Pulses
+All India,Nigerseed,Kharif,2025-26,9537.0,Rs/Qtl,MSP,Oilseeds
+All India,Paddy Common,Kharif,2025-26,2369.0,Rs/Qtl,MSP,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2025-26,2389.0,Rs/Qtl,MSP,Cereals
+All India,Ragi,Kharif,2025-26,4886.0,Rs/Qtl,MSP,Cereals
+All India,Rapeseed/ mustard,Rabi,2025-26,5950.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2025-26,5940.0,Rs/Qtl,MSP,Oilseeds
+All India,Sesamum,Kharif,2025-26,9846.0,Rs/Qtl,MSP,Oilseeds
+All India,Soyabean Yellow,Kharif,2025-26,5328.0,Rs/Qtl,MSP,Oilseeds
+All India,Sugarcane,Other,2025-26,355.0,Rs/Qtl,MSP,Commercial crops
+All India,SunflowerSeed,Kharif,2025-26,7721.0,Rs/Qtl,MSP,Oilseeds
+All India,Tur (Arhar),Kharif,2025-26,8000.0,Rs/Qtl,MSP,Pulses
+All India,Urad,Kharif,2025-26,7800.0,Rs/Qtl,MSP,Pulses
+All India,Wheat,Rabi,2025-26,2425.0,Rs/Qtl,MSP,Cereals
+All India,Barley,Rabi,2026-27,2150.0,Rs/Qtl,MSP,Cereals
+All India,Gram,Rabi,2026-27,5875.0,Rs/Qtl,MSP,Pulses
+All India,Lentil (Masur),Rabi,2026-27,7000.0,Rs/Qtl,MSP,Pulses
+All India,Rapeseed/ mustard,Rabi,2026-27,6200.0,Rs/Qtl,MSP,Oilseeds
+All India,Safflower,Rabi,2026-27,6540.0,Rs/Qtl,MSP,Oilseeds
+All India,Wheat,Rabi,2026-27,2585.0,Rs/Qtl,MSP,Cereals
+All India,Bajra,Kharif,2014-15,0.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2014-15,50.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2014-15,330.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2014-15,300.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2014-15,75.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2014-15,0.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2014-15,30.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2014-15,30.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2014-15,100.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2014-15,125.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2014-15,50.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2014-15,0.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2014-15,50.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2014-15,100.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2014-15,100.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy(F)/Grade'A',Kharif,2014-15,55.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2014-15,50.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2014-15,50.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2014-15,50.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2014-15,100.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Black,Kharif,2014-15,0.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2014-15,0.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2014-15,10.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2014-15,50.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2014-15,50.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2014-15,50.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2014-15,50.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2015-16,25.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2015-16,75.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2015-16,410.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2015-16,400.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2015-16,325.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2015-16,30.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2015-16,40.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2015-16,40.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2015-16,300.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2015-16,325.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2015-16,50.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2015-16,15.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2015-16,50.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2015-16,250.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2015-16,50.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2015-16,50.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2015-16,50.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2015-16,100.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2015-16,250.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2015-16,250.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2015-16,100.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2015-16,40.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2015-16,10.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2015-16,50.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2015-16,275.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2015-16,275.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2015-16,75.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2016-17,55.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2016-17,100.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2016-17,545.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2016-17,550.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2016-17,500.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2016-17,190.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2016-17,55.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2016-17,60.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2016-17,500.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2016-17,550.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2016-17,60.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2016-17,40.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2016-17,60.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2016-17,375.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2016-17,175.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2016-17,60.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2016-17,60.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2016-17,75.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2016-17,350.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2016-17,400.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2016-17,300.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2016-17,175.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2016-17,0.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2016-17,150.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2016-17,425.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2016-17,375.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2016-17,100.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2017-18,95.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2017-18,85.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2017-18,965.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2017-18,1011.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2017-18,400.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2017-18,230.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2017-18,75.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2017-18,75.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2017-18,300.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2017-18,300.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2017-18,160.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2017-18,60.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2017-18,160.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2017-18,350.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2017-18,225.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2017-18,80.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2017-18,80.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2017-18,175.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2017-18,300.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2017-18,400.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2017-18,300.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2017-18,275.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2017-18,25.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2017-18,150.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2017-18,400.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2017-18,400.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2017-18,110.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2018-19,525.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2018-19,30.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2018-19,2170.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2018-19,2010.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2018-19,220.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2018-19,440.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2018-19,730.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2018-19,725.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2018-19,200.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2018-19,225.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2018-19,1130.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2018-19,275.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2018-19,1130.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2018-19,1400.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2018-19,1827.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2018-19,200.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2018-19,180.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2018-19,997.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2018-19,200.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2018-19,845.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2018-19,949.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2018-19,349.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2018-19,20.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2018-19,1288.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2018-19,225.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2018-19,200.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2018-19,105.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2019-20,50.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2019-20,85.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2019-20,380.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2019-20,439.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2019-20,255.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2019-20,200.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2019-20,120.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2019-20,120.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2019-20,250.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2019-20,325.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2019-20,100.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2019-20,60.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2019-20,105.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2019-20,75.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2019-20,63.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2019-20,65.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2019-20,65.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2019-20,253.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2019-20,225.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2019-20,270.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2019-20,236.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2019-20,311.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2019-20,0.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2019-20,262.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2019-20,125.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2019-20,100.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2019-20,85.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2020-21,150.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2020-21,75.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2020-21,300.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2020-21,375.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2020-21,225.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2020-21,185.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2020-21,70.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2020-21,70.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2020-21,275.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2020-21,300.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2020-21,275.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2020-21,90.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2020-21,260.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2020-21,146.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2020-21,755.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2020-21,53.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2020-21,53.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2020-21,145.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2020-21,225.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2020-21,112.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2020-21,370.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2020-21,170.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2020-21,10.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2020-21,235.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2020-21,200.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2020-21,300.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2020-21,50.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2021-22,100.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2021-22,35.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2021-22,400.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2021-22,255.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2021-22,130.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2021-22,275.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2021-22,118.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2021-22,118.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2021-22,275.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2021-22,400.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2021-22,200.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2021-22,20.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2021-22,211.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2021-22,79.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2021-22,235.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2021-22,72.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2021-22,72.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2021-22,82.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2021-22,400.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2021-22,114.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2021-22,452.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2021-22,70.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2021-22,5.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2021-22,130.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2021-22,300.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2021-22,300.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2021-22,40.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2022-23,100.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2022-23,100.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2022-23,750.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2022-23,270.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2022-23,105.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2022-23,300.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2022-23,232.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2022-23,232.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2022-23,250.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2022-23,500.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2022-23,355.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2022-23,92.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2022-23,354.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2022-23,480.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2022-23,357.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2022-23,100.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2022-23,100.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2022-23,201.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2022-23,400.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2022-23,209.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2022-23,523.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2022-23,350.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2022-23,15.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2022-23,385.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2022-23,300.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2022-23,300.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2022-23,110.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2023-24,150.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2023-24,115.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2023-24,0.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2023-24,0.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2023-24,105.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2023-24,527.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2023-24,210.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2023-24,235.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2023-24,300.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2023-24,425.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2023-24,640.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2023-24,128.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2023-24,540.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2023-24,803.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2023-24,447.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2023-24,143.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2023-24,143.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2023-24,268.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2023-24,200.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2023-24,150.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2023-24,805.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2023-24,300.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2023-24,10.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2023-24,360.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2023-24,400.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2023-24,350.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2023-24,150.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2024-25,125.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2024-25,130.0,Rs/Qtl,Absolute change,Cereals
+All India,Gram,Rabi,2024-25,210.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2024-25,406.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2024-25,191.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2024-25,196.0,Rs/Qtl,Absolute change,Cereals
+All India,Lentil (Masur),Rabi,2024-25,275.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2024-25,501.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2024-25,135.0,Rs/Qtl,Absolute change,Cereals
+All India,Moong,Kharif,2024-25,124.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2024-25,983.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2024-25,117.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2024-25,117.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2024-25,444.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2024-25,300.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2024-25,140.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2024-25,632.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2024-25,292.0,Rs/Qtl,Absolute change,Oilseeds
+All India,SunflowerSeed,Kharif,2024-25,520.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2024-25,550.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2024-25,450.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2024-25,150.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2025-26,150.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2025-26,170.0,Rs/Qtl,Absolute change,Cereals
+All India,Copra (Ball),Other,2025-26,350.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2025-26,722.0,Rs/Qtl,Absolute change,Commercial crops subsidiary
+All India,Gram,Rabi,2025-26,0.0,Rs/Qtl,Absolute change,Pulses
+All India,Groundnut,Kharif,2025-26,480.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2025-26,328.0,Rs/Qtl,Absolute change,Cereals
+All India,Jowar-Maldandi,Kharif,2025-26,328.0,Rs/Qtl,Absolute change,Cereals
+All India,Jute,Other,2025-26,600.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Lentil (Masur),Rabi,2025-26,0.0,Rs/Qtl,Absolute change,Pulses
+All India,Long Staple Cotton,Kharif,2025-26,589.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Maize,Kharif,2025-26,175.0,Rs/Qtl,Absolute change,Cereals
+All India,Medium Staple Cotton,Kharif,2025-26,1090.0,Rs/Qtl,Absolute change,Commercial crops
+All India,Moong,Kharif,2025-26,86.0,Rs/Qtl,Absolute change,Pulses
+All India,Nigerseed,Kharif,2025-26,820.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Paddy Common,Kharif,2025-26,69.0,Rs/Qtl,Absolute change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2025-26,69.0,Rs/Qtl,Absolute change,Cereals
+All India,Ragi,Kharif,2025-26,596.0,Rs/Qtl,Absolute change,Cereals
+All India,Rapeseed/ mustard,Rabi,2025-26,0.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2025-26,0.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sesamum,Kharif,2025-26,579.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Soyabean Yellow,Kharif,2025-26,436.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Sugarcane,Other,2025-26,40.0,Rs/Qtl,Absolute change,Commercial crops
+All India,SunflowerSeed,Kharif,2025-26,441.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Tur (Arhar),Kharif,2025-26,450.0,Rs/Qtl,Absolute change,Pulses
+All India,Urad,Kharif,2025-26,400.0,Rs/Qtl,Absolute change,Pulses
+All India,Wheat,Rabi,2025-26,0.0,Rs/Qtl,Absolute change,Cereals
+All India,Barley,Rabi,2026-27,0.0,Rs/Qtl,Absolute change,Cereals
+All India,Gram,Rabi,2026-27,225.0,Rs/Qtl,Absolute change,Pulses
+All India,Lentil (Masur),Rabi,2026-27,300.0,Rs/Qtl,Absolute change,Pulses
+All India,Rapeseed/ mustard,Rabi,2026-27,250.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Safflower,Rabi,2026-27,600.0,Rs/Qtl,Absolute change,Oilseeds
+All India,Wheat,Rabi,2026-27,160.0,Rs/Qtl,Absolute change,Cereals
+All India,Bajra,Kharif,2014-15,0.0,%,% change,Cereals
+All India,Barley,Rabi,2014-15,4.55,%,% change,Cereals
+All India,Copra (Ball),Other,2014-15,6.0,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2014-15,5.71,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2014-15,2.42,%,% change,Pulses
+All India,Groundnut,Kharif,2014-15,0.0,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2014-15,2.0,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2014-15,1.97,%,% change,Cereals
+All India,Jute,Other,2014-15,4.35,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2014-15,4.24,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2014-15,1.25,%,% change,Commercial crops
+All India,Maize,Kharif,2014-15,0.0,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2014-15,1.35,%,% change,Commercial crops
+All India,Moong,Kharif,2014-15,2.22,%,% change,Pulses
+All India,Nigerseed,Kharif,2014-15,2.86,%,% change,Oilseeds
+All India,Paddy(F)/Grade'A',Kharif,2014-15,4.09,%,% change,Cereals
+All India,Ragi,Kharif,2014-15,3.33,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2014-15,1.64,%,% change,Oilseeds
+All India,Safflower,Rabi,2014-15,1.67,%,% change,Oilseeds
+All India,Sesamum,Kharif,2014-15,2.22,%,% change,Oilseeds
+All India,Soyabean Black,Kharif,2014-15,0.0,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2014-15,0.0,%,% change,Oilseeds
+All India,Sugarcane,Other,2014-15,4.76,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2014-15,1.35,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2014-15,1.16,%,% change,Pulses
+All India,Urad,Kharif,2014-15,1.16,%,% change,Pulses
+All India,Wheat,Rabi,2014-15,3.57,%,% change,Cereals
+All India,Bajra,Kharif,2015-16,2.0,%,% change,Cereals
+All India,Barley,Rabi,2015-16,6.52,%,% change,Cereals
+All India,Copra (Ball),Other,2015-16,7.03,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2015-16,7.21,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2015-16,10.24,%,% change,Pulses
+All India,Groundnut,Kharif,2015-16,0.75,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2015-16,2.61,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2015-16,2.58,%,% change,Cereals
+All India,Jute,Other,2015-16,12.5,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2015-16,10.57,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2015-16,1.23,%,% change,Commercial crops
+All India,Maize,Kharif,2015-16,1.15,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2015-16,1.33,%,% change,Commercial crops
+All India,Moong,Kharif,2015-16,5.43,%,% change,Pulses
+All India,Nigerseed,Kharif,2015-16,1.39,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2015-16,3.68,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2015-16,3.57,%,% change,Cereals
+All India,Ragi,Kharif,2015-16,6.45,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2015-16,8.06,%,% change,Oilseeds
+All India,Safflower,Rabi,2015-16,8.2,%,% change,Oilseeds
+All India,Sesamum,Kharif,2015-16,2.17,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2015-16,1.56,%,% change,Oilseeds
+All India,Sugarcane,Other,2015-16,4.55,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2015-16,1.33,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2015-16,6.32,%,% change,Pulses
+All India,Urad,Kharif,2015-16,6.32,%,% change,Pulses
+All India,Wheat,Rabi,2015-16,5.17,%,% change,Cereals
+All India,Bajra,Kharif,2016-17,4.31,%,% change,Cereals
+All India,Barley,Rabi,2016-17,8.16,%,% change,Cereals
+All India,Copra (Ball),Other,2016-17,8.73,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2016-17,9.24,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2016-17,14.29,%,% change,Pulses
+All India,Groundnut,Kharif,2016-17,4.71,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2016-17,3.5,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2016-17,3.77,%,% change,Cereals
+All India,Jute,Other,2016-17,18.52,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2016-17,16.18,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2016-17,1.46,%,% change,Commercial crops
+All India,Maize,Kharif,2016-17,3.02,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2016-17,1.58,%,% change,Commercial crops
+All India,Moong,Kharif,2016-17,7.73,%,% change,Pulses
+All India,Nigerseed,Kharif,2016-17,4.79,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2016-17,4.26,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2016-17,4.14,%,% change,Cereals
+All India,Ragi,Kharif,2016-17,4.55,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2016-17,10.45,%,% change,Oilseeds
+All India,Safflower,Rabi,2016-17,12.12,%,% change,Oilseeds
+All India,Sesamum,Kharif,2016-17,6.38,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2016-17,6.73,%,% change,Oilseeds
+All India,Sugarcane,Other,2016-17,0.0,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2016-17,3.95,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2016-17,9.19,%,% change,Pulses
+All India,Urad,Kharif,2016-17,8.11,%,% change,Pulses
+All India,Wheat,Rabi,2016-17,6.56,%,% change,Cereals
+All India,Bajra,Kharif,2017-18,7.14,%,% change,Cereals
+All India,Barley,Rabi,2017-18,6.42,%,% change,Cereals
+All India,Copra (Ball),Other,2017-18,14.22,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2017-18,15.55,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2017-18,10.0,%,% change,Pulses
+All India,Groundnut,Kharif,2017-18,5.45,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2017-18,4.62,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2017-18,4.55,%,% change,Cereals
+All India,Jute,Other,2017-18,9.38,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2017-18,7.59,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2017-18,3.85,%,% change,Commercial crops
+All India,Maize,Kharif,2017-18,4.4,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2017-18,4.15,%,% change,Commercial crops
+All India,Moong,Kharif,2017-18,6.7,%,% change,Pulses
+All India,Nigerseed,Kharif,2017-18,5.88,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2017-18,5.44,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2017-18,5.3,%,% change,Cereals
+All India,Ragi,Kharif,2017-18,10.14,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2017-18,8.11,%,% change,Oilseeds
+All India,Safflower,Rabi,2017-18,10.81,%,% change,Oilseeds
+All India,Sesamum,Kharif,2017-18,6.0,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2017-18,9.91,%,% change,Oilseeds
+All India,Sugarcane,Other,2017-18,10.87,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2017-18,3.8,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2017-18,7.92,%,% change,Pulses
+All India,Urad,Kharif,2017-18,8.0,%,% change,Pulses
+All India,Wheat,Rabi,2017-18,6.77,%,% change,Cereals
+All India,Bajra,Kharif,2018-19,36.84,%,% change,Cereals
+All India,Barley,Rabi,2018-19,2.13,%,% change,Cereals
+All India,Copra (Ball),Other,2018-19,28.0,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2018-19,26.76,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2018-19,5.0,%,% change,Pulses
+All India,Groundnut,Kharif,2018-19,9.89,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2018-19,42.94,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2018-19,42.03,%,% change,Cereals
+All India,Jute,Other,2018-19,5.71,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2018-19,5.29,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2018-19,26.16,%,% change,Commercial crops
+All India,Maize,Kharif,2018-19,19.3,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2018-19,28.11,%,% change,Commercial crops
+All India,Moong,Kharif,2018-19,25.11,%,% change,Pulses
+All India,Nigerseed,Kharif,2018-19,45.11,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2018-19,12.9,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2018-19,11.32,%,% change,Cereals
+All India,Ragi,Kharif,2018-19,52.47,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2018-19,5.0,%,% change,Oilseeds
+All India,Safflower,Rabi,2018-19,20.61,%,% change,Oilseeds
+All India,Sesamum,Kharif,2018-19,17.91,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2018-19,11.44,%,% change,Oilseeds
+All India,Sugarcane,Other,2018-19,7.84,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2018-19,31.41,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2018-19,4.13,%,% change,Pulses
+All India,Urad,Kharif,2018-19,3.7,%,% change,Pulses
+All India,Wheat,Rabi,2018-19,6.05,%,% change,Cereals
+All India,Bajra,Kharif,2019-20,2.56,%,% change,Cereals
+All India,Barley,Rabi,2019-20,5.9,%,% change,Cereals
+All India,Copra (Ball),Other,2019-20,3.83,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2019-20,4.61,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2019-20,5.52,%,% change,Pulses
+All India,Groundnut,Kharif,2019-20,4.09,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2019-20,4.94,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2019-20,4.9,%,% change,Cereals
+All India,Jute,Other,2019-20,6.76,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2019-20,7.26,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2019-20,1.83,%,% change,Commercial crops
+All India,Maize,Kharif,2019-20,3.53,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2019-20,2.04,%,% change,Commercial crops
+All India,Moong,Kharif,2019-20,1.08,%,% change,Pulses
+All India,Nigerseed,Kharif,2019-20,1.07,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2019-20,3.71,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2019-20,3.67,%,% change,Cereals
+All India,Ragi,Kharif,2019-20,8.73,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2019-20,5.36,%,% change,Oilseeds
+All India,Safflower,Rabi,2019-20,5.46,%,% change,Oilseeds
+All India,Sesamum,Kharif,2019-20,3.78,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2019-20,9.15,%,% change,Oilseeds
+All India,Sugarcane,Other,2019-20,0.0,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2019-20,4.86,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2019-20,2.2,%,% change,Pulses
+All India,Urad,Kharif,2019-20,1.79,%,% change,Pulses
+All India,Wheat,Rabi,2019-20,4.62,%,% change,Cereals
+All India,Bajra,Kharif,2020-21,7.5,%,% change,Cereals
+All India,Barley,Rabi,2020-21,4.92,%,% change,Cereals
+All India,Copra (Ball),Other,2020-21,2.91,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2020-21,3.77,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2020-21,4.62,%,% change,Pulses
+All India,Groundnut,Kharif,2020-21,3.63,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2020-21,2.75,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2020-21,2.72,%,% change,Cereals
+All India,Jute,Other,2020-21,6.96,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2020-21,6.25,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2020-21,4.95,%,% change,Commercial crops
+All India,Maize,Kharif,2020-21,5.11,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2020-21,4.95,%,% change,Commercial crops
+All India,Moong,Kharif,2020-21,2.07,%,% change,Pulses
+All India,Nigerseed,Kharif,2020-21,12.71,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2020-21,2.92,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2020-21,2.89,%,% change,Cereals
+All India,Ragi,Kharif,2020-21,4.6,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2020-21,5.08,%,% change,Oilseeds
+All India,Safflower,Rabi,2020-21,2.15,%,% change,Oilseeds
+All India,Sesamum,Kharif,2020-21,5.71,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2020-21,4.58,%,% change,Oilseeds
+All India,Sugarcane,Other,2020-21,3.64,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2020-21,4.16,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2020-21,3.45,%,% change,Pulses
+All India,Urad,Kharif,2020-21,5.26,%,% change,Pulses
+All India,Wheat,Rabi,2020-21,2.6,%,% change,Cereals
+All India,Bajra,Kharif,2021-22,4.65,%,% change,Cereals
+All India,Barley,Rabi,2021-22,2.19,%,% change,Cereals
+All India,Copra (Ball),Other,2021-22,3.77,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2021-22,2.47,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2021-22,2.55,%,% change,Pulses
+All India,Groundnut,Kharif,2021-22,5.21,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2021-22,4.5,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2021-22,4.47,%,% change,Cereals
+All India,Jute,Other,2021-22,6.51,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2021-22,7.84,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2021-22,3.43,%,% change,Commercial crops
+All India,Maize,Kharif,2021-22,1.08,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2021-22,3.83,%,% change,Commercial crops
+All India,Moong,Kharif,2021-22,1.1,%,% change,Pulses
+All India,Nigerseed,Kharif,2021-22,3.51,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2021-22,3.85,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2021-22,3.81,%,% change,Cereals
+All India,Ragi,Kharif,2021-22,2.49,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2021-22,8.6,%,% change,Oilseeds
+All India,Safflower,Rabi,2021-22,2.14,%,% change,Oilseeds
+All India,Sesamum,Kharif,2021-22,6.59,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2021-22,1.8,%,% change,Oilseeds
+All India,Sugarcane,Other,2021-22,1.75,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2021-22,2.21,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2021-22,5.0,%,% change,Pulses
+All India,Urad,Kharif,2021-22,5.0,%,% change,Pulses
+All India,Wheat,Rabi,2021-22,2.03,%,% change,Cereals
+All India,Bajra,Kharif,2022-23,4.44,%,% change,Cereals
+All India,Barley,Rabi,2022-23,6.12,%,% change,Cereals
+All India,Copra (Ball),Other,2022-23,6.82,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2022-23,2.55,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2022-23,2.01,%,% change,Pulses
+All India,Groundnut,Kharif,2022-23,5.41,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2022-23,8.47,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2022-23,8.41,%,% change,Cereals
+All India,Jute,Other,2022-23,5.56,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2022-23,9.09,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2022-23,5.89,%,% change,Commercial crops
+All India,Maize,Kharif,2022-23,4.92,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2022-23,6.18,%,% change,Commercial crops
+All India,Moong,Kharif,2022-23,6.6,%,% change,Pulses
+All India,Nigerseed,Kharif,2022-23,5.15,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2022-23,5.15,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2022-23,5.1,%,% change,Cereals
+All India,Ragi,Kharif,2022-23,5.95,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2022-23,7.92,%,% change,Oilseeds
+All India,Safflower,Rabi,2022-23,3.84,%,% change,Oilseeds
+All India,Sesamum,Kharif,2022-23,7.16,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2022-23,8.86,%,% change,Oilseeds
+All India,Sugarcane,Other,2022-23,5.17,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2022-23,6.4,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2022-23,4.76,%,% change,Pulses
+All India,Urad,Kharif,2022-23,4.76,%,% change,Pulses
+All India,Wheat,Rabi,2022-23,5.46,%,% change,Cereals
+All India,Bajra,Kharif,2023-24,6.38,%,% change,Cereals
+All India,Barley,Rabi,2023-24,6.63,%,% change,Cereals
+All India,Copra (Ball),Other,2023-24,0.0,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2023-24,0.0,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2023-24,1.97,%,% change,Pulses
+All India,Groundnut,Kharif,2023-24,9.01,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2023-24,7.07,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2023-24,7.86,%,% change,Cereals
+All India,Jute,Other,2023-24,6.32,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2023-24,7.08,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2023-24,10.03,%,% change,Commercial crops
+All India,Maize,Kharif,2023-24,6.52,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2023-24,8.88,%,% change,Commercial crops
+All India,Moong,Kharif,2023-24,10.35,%,% change,Pulses
+All India,Nigerseed,Kharif,2023-24,6.13,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2023-24,7.01,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2023-24,6.94,%,% change,Cereals
+All India,Ragi,Kharif,2023-24,7.49,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2023-24,3.67,%,% change,Oilseeds
+All India,Safflower,Rabi,2023-24,2.65,%,% change,Oilseeds
+All India,Sesamum,Kharif,2023-24,10.28,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2023-24,6.98,%,% change,Oilseeds
+All India,Sugarcane,Other,2023-24,3.28,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2023-24,5.63,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2023-24,6.06,%,% change,Pulses
+All India,Urad,Kharif,2023-24,5.3,%,% change,Pulses
+All India,Wheat,Rabi,2023-24,7.06,%,% change,Cereals
+All India,Bajra,Kharif,2024-25,5.0,%,% change,Cereals
+All India,Barley,Rabi,2024-25,7.03,%,% change,Cereals
+All India,Gram,Rabi,2024-25,3.86,%,% change,Pulses
+All India,Groundnut,Kharif,2024-25,6.37,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2024-25,6.01,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2024-25,6.08,%,% change,Cereals
+All India,Lentil (Masur),Rabi,2024-25,4.28,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2024-25,7.14,%,% change,Commercial crops
+All India,Maize,Kharif,2024-25,6.46,%,% change,Cereals
+All India,Moong,Kharif,2024-25,1.45,%,% change,Pulses
+All India,Nigerseed,Kharif,2024-25,12.71,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2024-25,5.36,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2024-25,5.31,%,% change,Cereals
+All India,Ragi,Kharif,2024-25,11.54,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2024-25,5.31,%,% change,Oilseeds
+All India,Safflower,Rabi,2024-25,2.41,%,% change,Oilseeds
+All India,Sesamum,Kharif,2024-25,7.32,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2024-25,6.35,%,% change,Oilseeds
+All India,SunflowerSeed,Kharif,2024-25,7.69,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2024-25,7.86,%,% change,Pulses
+All India,Urad,Kharif,2024-25,6.47,%,% change,Pulses
+All India,Wheat,Rabi,2024-25,6.59,%,% change,Cereals
+All India,Bajra,Kharif,2025-26,5.71,%,% change,Cereals
+All India,Barley,Rabi,2025-26,8.59,%,% change,Cereals
+All India,Copra (Ball),Other,2025-26,2.98,%,% change,Commercial crops subsidiary
+All India,Copra (Milling),Other,2025-26,6.65,%,% change,Commercial crops subsidiary
+All India,Gram,Rabi,2025-26,0.0,%,% change,Pulses
+All India,Groundnut,Kharif,2025-26,7.08,%,% change,Oilseeds
+All India,Jowar-Hybrid,Kharif,2025-26,9.73,%,% change,Cereals
+All India,Jowar-Maldandi,Kharif,2025-26,9.59,%,% change,Cereals
+All India,Jute,Other,2025-26,11.88,%,% change,Commercial crops
+All India,Lentil (Masur),Rabi,2025-26,0.0,%,% change,Pulses
+All India,Long Staple Cotton,Kharif,2025-26,7.83,%,% change,Commercial crops
+All India,Maize,Kharif,2025-26,7.87,%,% change,Cereals
+All India,Medium Staple Cotton,Kharif,2025-26,16.47,%,% change,Commercial crops
+All India,Moong,Kharif,2025-26,0.99,%,% change,Pulses
+All India,Nigerseed,Kharif,2025-26,9.41,%,% change,Oilseeds
+All India,Paddy Common,Kharif,2025-26,3.0,%,% change,Cereals
+All India,Paddy(F)/Grade'A',Kharif,2025-26,2.97,%,% change,Cereals
+All India,Ragi,Kharif,2025-26,13.89,%,% change,Cereals
+All India,Rapeseed/ mustard,Rabi,2025-26,0.0,%,% change,Oilseeds
+All India,Safflower,Rabi,2025-26,0.0,%,% change,Oilseeds
+All India,Sesamum,Kharif,2025-26,6.25,%,% change,Oilseeds
+All India,Soyabean Yellow,Kharif,2025-26,8.91,%,% change,Oilseeds
+All India,Sugarcane,Other,2025-26,12.7,%,% change,Commercial crops
+All India,SunflowerSeed,Kharif,2025-26,6.06,%,% change,Oilseeds
+All India,Tur (Arhar),Kharif,2025-26,5.96,%,% change,Pulses
+All India,Urad,Kharif,2025-26,5.41,%,% change,Pulses
+All India,Wheat,Rabi,2025-26,0.0,%,% change,Cereals
+All India,Barley,Rabi,2026-27,0.0,%,% change,Cereals
+All India,Gram,Rabi,2026-27,3.98,%,% change,Pulses
+All India,Lentil (Masur),Rabi,2026-27,4.48,%,% change,Pulses
+All India,Rapeseed/ mustard,Rabi,2026-27,4.2,%,% change,Oilseeds
+All India,Safflower,Rabi,2026-27,10.1,%,% change,Oilseeds
+All India,Wheat,Rabi,2026-27,6.6,%,% change,Cereals

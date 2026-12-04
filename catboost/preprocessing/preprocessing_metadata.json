@@ -1,0 +1,94 @@
+{
+  "dataset_source": "data/processed/crop_yield_modeling_table.csv",
+  "target": "yield_tonnes_ha",
+  "target_unit": "tonnes/hectare",
+  "max_yield_filter_t_ha": 100.0,
+  "excluded_leakage_features": [
+    "area_ha",
+    "production_tonnes"
+  ],
+  "feature_cols": [
+    "state",
+    "district",
+    "crop",
+    "season",
+    "year_start",
+    "weather_t_mean_c",
+    "weather_t_max_c",
+    "weather_t_min_c",
+    "weather_rh_pct",
+    "weather_precip_mm",
+    "weather_monsoon_precip_mm",
+    "weather_wind_m_s",
+    "fertilizer_npk_thousand_tonnes",
+    "soil_ph_median",
+    "soil_oc_pct_median",
+    "soil_n_kg_ha_median",
+    "soil_p_kg_ha_median",
+    "soil_k_kg_ha_median"
+  ],
+  "categorical_features": [
+    "state",
+    "district",
+    "crop",
+    "season"
+  ],
+  "numerical_features": [
+    "year_start",
+    "weather_t_mean_c",
+    "weather_t_max_c",
+    "weather_t_min_c",
+    "weather_rh_pct",
+    "weather_precip_mm",
+    "weather_monsoon_precip_mm",
+    "weather_wind_m_s",
+    "fertilizer_npk_thousand_tonnes",
+    "soil_ph_median",
+    "soil_oc_pct_median",
+    "soil_n_kg_ha_median",
+    "soil_p_kg_ha_median",
+    "soil_k_kg_ha_median"
+  ],
+  "missing_value_handling": {
+    "categorical": "filled/blank \u2192 __UNK__; CatBoost native cat handling",
+    "numerical": "left as NaN; CatBoost handles missing floats"
+  },
+  "n_rows_total": 318802,
+  "n_fit": 210288,
+  "n_val": 37110,
+  "n_test": 71404,
+  "train_year_max": 2015,
+  "test_year_min": 2016,
+  "validation": {
+    "source": "random subset of training-period rows only",
+    "fraction": 0.15,
+    "random_seed": 42
+  },
+  "hyperparameters": {
+    "iterations": 2000,
+    "learning_rate": 0.05,
+    "depth": 8,
+    "loss_function": "RMSE",
+    "eval_metric": "RMSE",
+    "random_seed": 42,
+    "l2_leaf_reg": 5,
+    "random_strength": 1,
+    "bootstrap_type": "Bayesian",
+    "verbose": 100,
+    "od_type": "Iter",
+    "od_wait": 100,
+    "use_best_model": true,
+    "task_type": "GPU",
+    "allow_writing_files": false
+  },
+  "best_iteration": 1999,
+  "random_seed": 42,
+  "task_type": "GPU",
+  "model_version": "CatBoostRegressor",
+  "metrics_test": {
+    "MAE": 1.3126241479018288,
+    "RMSE": 3.5453967871412577,
+    "R2": 0.9114523639082992
+  },
+  "min_crop_samples_for_crop_wise": 50
+}

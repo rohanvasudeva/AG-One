@@ -1,0 +1,145 @@
+{
+  "dataset_source": "data/processed/crop_yield_modeling_table.csv",
+  "target": "yield_tonnes_ha",
+  "feature_cols": [
+    "state",
+    "district",
+    "crop",
+    "season",
+    "year_start",
+    "weather_t_mean_c",
+    "weather_t_max_c",
+    "weather_t_min_c",
+    "weather_rh_pct",
+    "weather_precip_mm",
+    "weather_monsoon_precip_mm",
+    "weather_wind_m_s",
+    "fertilizer_npk_thousand_tonnes",
+    "soil_ph_median",
+    "soil_oc_pct_median",
+    "soil_n_kg_ha_median",
+    "soil_p_kg_ha_median",
+    "soil_k_kg_ha_median"
+  ],
+  "categorical_features": [
+    "state",
+    "district",
+    "crop",
+    "season"
+  ],
+  "numerical_features": [
+    "year_start",
+    "weather_t_mean_c",
+    "weather_t_max_c",
+    "weather_t_min_c",
+    "weather_rh_pct",
+    "weather_precip_mm",
+    "weather_monsoon_precip_mm",
+    "weather_wind_m_s",
+    "fertilizer_npk_thousand_tonnes",
+    "soil_ph_median",
+    "soil_oc_pct_median",
+    "soil_n_kg_ha_median",
+    "soil_p_kg_ha_median",
+    "soil_k_kg_ha_median"
+  ],
+  "train_year_max": 2015,
+  "test_year_min": 2016,
+  "oof_folds": [
+    {
+      "train_max_year": 2008,
+      "val_min_year": 2009,
+      "val_max_year": 2010
+    },
+    {
+      "train_max_year": 2010,
+      "val_min_year": 2011,
+      "val_max_year": 2012
+    },
+    {
+      "train_max_year": 2012,
+      "val_min_year": 2013,
+      "val_max_year": 2014
+    },
+    {
+      "train_max_year": 2014,
+      "val_min_year": 2015,
+      "val_max_year": 2015
+    }
+  ],
+  "n_oof_records": 90643,
+  "oof_excluded_reason": "years before first fold validation block have no OOF preds",
+  "ridge_alpha": 10.0,
+  "ridge_alpha_scores_oof": {
+    "0.1": 1.3044522906835037,
+    "1.0": 1.3044519202275715,
+    "10.0": 1.3044482160970186
+  },
+  "weights": [
+    0.6000000000000001,
+    0.0,
+    0.3999999999999999
+  ],
+  "selected_method": "weighted",
+  "oof_ensemble_metrics": {
+    "mean": {
+      "MAE": 165.6786966126812,
+      "RMSE": 854.5890440573612,
+      "R2": -5836.704321482942
+    },
+    "weighted": {
+      "MAE": 1.1548841812332513,
+      "RMSE": 3.6650575155210747,
+      "R2": 0.8926284947785218
+    },
+    "ridge": {
+      "MAE": 1.1869363603339993,
+      "RMSE": 3.5540977078275247,
+      "R2": 0.8990314361907975
+    }
+  },
+  "test_metrics": {
+    "MLP": {
+      "MAE": 1.3210580526884956,
+      "RMSE": 3.6371780176068094,
+      "R2": 0.9068084804583939
+    },
+    "TabNet": {
+      "MAE": 1.678786354869897,
+      "RMSE": 4.138568385554658,
+      "R2": 0.8793443816621621
+    },
+    "CatBoost": {
+      "MAE": 1.3126241479018288,
+      "RMSE": 3.5453967871412577,
+      "R2": 0.9114523639082992
+    },
+    "HybridMean": {
+      "MAE": 1.3262320162021397,
+      "RMSE": 3.5016670039554936,
+      "R2": 0.9136232288489334
+    },
+    "HybridWeighted": {
+      "MAE": 1.2658867776355363,
+      "RMSE": 3.468105433044136,
+      "R2": 0.9152710427305843
+    },
+    "HybridRidge": {
+      "MAE": 1.2665482174984302,
+      "RMSE": 3.42484362980245,
+      "R2": 0.9173717085303984
+    }
+  },
+  "base_model_paths": {
+    "mlp": "mlp/models/crop_yield_mlp.pt",
+    "tabnet": "tabnet/models/crop_yield_tabnet.zip",
+    "catboost": "catboost/models/crop_yield_catboost.cbm"
+  },
+  "oof_compute_note": "Expanding-window chronological folds. Neural OOF uses fewer epochs than production models for compute; final test preds use saved full models.",
+  "random_seed": 42,
+  "base_preprocessing": {
+    "mlp": "one-hot state/crop/season + district frequency + z-score nums (mlp/preprocessing)",
+    "tabnet": "label-encode cats + median impute nums (tabnet/preprocessing)",
+    "catboost": "native categorical columns; numeric NaNs allowed (catboost/preprocessing)"
+  }
+}

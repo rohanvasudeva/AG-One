@@ -1,0 +1,24 @@
+{
+  "dataset": "data/processed/crop_yield_modeling_table.csv",
+  "target": "yield_tonnes_ha",
+  "train_year_max": 2015,
+  "test_year_min": 2016,
+  "random_seed": 42,
+  "min_crop_samples": 50,
+  "oof_folds": [
+    {"train_max_year": 2008, "val_min_year": 2009, "val_max_year": 2010},
+    {"train_max_year": 2010, "val_min_year": 2011, "val_max_year": 2012},
+    {"train_max_year": 2012, "val_min_year": 2013, "val_max_year": 2014},
+    {"train_max_year": 2014, "val_min_year": 2015, "val_max_year": 2015}
+  ],
+  "oof_note": "Expanding-window chronological folds. Neural OOF uses fewer epochs than production models for compute; final test preds use saved full models.",
+  "oof_mlp": {"max_epochs": 40, "patience": 8, "batch_size": 512, "lr": 0.001},
+  "oof_tabnet": {"max_epochs": 20, "patience": 5, "batch_size": 4096, "lr": 0.02},
+  "oof_catboost": {"iterations": 1000, "learning_rate": 0.05, "depth": 8, "od_wait": 50},
+  "ridge_alphas": [0.1, 1.0, 10.0],
+  "final_base_models": {
+    "mlp": "mlp/models/crop_yield_mlp.pt",
+    "tabnet": "tabnet/models/crop_yield_tabnet.zip",
+    "catboost": "catboost/models/crop_yield_catboost.cbm"
+  }
+}

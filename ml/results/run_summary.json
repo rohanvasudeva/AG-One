@@ -1,0 +1,64 @@
+{
+  "join_meta": {
+    "moa_rows": 319817,
+    "joined_rows": 319817,
+    "weather_match_rate": 0.9968263100460576,
+    "fertilizer_match_rate": 0.3708276920864119,
+    "soil_match_rate": 0.9898473189355163,
+    "max_yield_filter_t_ha": 100.0,
+    "moa_path": "data/processed/moa_district_apy_1997_2020_cleaned.csv"
+  },
+  "n_rows_modeling": 318802,
+  "n_train": 247398,
+  "n_test": 71404,
+  "train_year_max": 2015,
+  "test_year_min": 2016,
+  "features_categorical": [
+    "state",
+    "district",
+    "crop",
+    "season"
+  ],
+  "features_numeric": [
+    "year_start",
+    "weather_t_mean_c",
+    "weather_t_max_c",
+    "weather_t_min_c",
+    "weather_rh_pct",
+    "weather_precip_mm",
+    "weather_monsoon_precip_mm",
+    "weather_wind_m_s",
+    "fertilizer_npk_thousand_tonnes",
+    "soil_ph_median",
+    "soil_oc_pct_median",
+    "soil_n_kg_ha_median",
+    "soil_p_kg_ha_median",
+    "soil_k_kg_ha_median"
+  ],
+  "target": "yield_tonnes_ha",
+  "target_unit": "tonnes/hectare",
+  "excluded_leakage_features": [
+    "area_ha",
+    "production_tonnes"
+  ],
+  "metrics": {
+    "LinearRegression": {
+      "MAE": 2.719056231196933,
+      "RMSE": 5.82991533068307,
+      "R2": 0.7605737448421718
+    },
+    "DecisionTree": {
+      "MAE": 1.650138429531658,
+      "RMSE": 3.88706200853223,
+      "R2": 0.893563590552597
+    },
+    "RandomForest": {
+      "MAE": 1.416560543223938,
+      "RMSE": 3.588844287424031,
+      "R2": 0.9092688304387238
+    }
+  },
+  "best_model": "RandomForest",
+  "model_path": "ml/models/best_crop_yield_model.pkl",
+  "modeling_table": "data/processed/crop_yield_modeling_table.csv"
+}

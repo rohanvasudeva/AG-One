@@ -1,0 +1,25 @@
+{
+  "input": "data/raw/crop_production/moa_district_apy_1997_2020.csv",
+  "output": "data/processed/moa_district_apy_1997_2020_cleaned.csv",
+  "n_rows": 329239,
+  "missing": {
+    "production_tonnes": 4656,
+    "district": 286
+  },
+  "invalid_numeric": {},
+  "negative_numeric": {},
+  "duplicate_key_rows": 0,
+  "yield_vs_prod_area": {
+    "compared": 324583,
+    "median_abs_diff": 2.3076940358635056e-10,
+    "pct_abs_diff_gt_0_01": 0.0,
+    "pct_abs_diff_gt_1": 0.0
+  },
+  "n_years": 23,
+  "n_states": 37,
+  "n_seasons": 6,
+  "n_crops": 55,
+  "year_min": "1997-98",
+  "year_max": "2020-21",
+  "note": "Missing values were not imputed. Raw file unchanged."
+}
